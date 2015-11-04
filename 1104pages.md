@@ -21,7 +21,7 @@ index.html
 <！DOCTYPE html>
 <html>
 <ボディ>
-<h1>こんにちは世界</h1>
+<h1> こんにちは世界</h1>
 <p> 私はGitHub Pages.</p>によって接待される
 </ボディ>
 </html>
@@ -31,4 +31,7 @@ index.html
 
 
 リポジトリを入力、変更をコミットし、同期ボタンを押します
+... そして終わったら!
 
+
+ブラウザーを起動し、http://username.github.io に行く
