@@ -34,4 +34,7 @@ index.html
 ... そして終わったら!
 
 
-ブラウザーを起動し、http://username.github.io に行く
+➄ブラウザーを起動し、http://username.github.io に行く
+... そして終わったら!
+
+
