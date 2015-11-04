@@ -21,7 +21,7 @@ index.html
 <！DOCTYPE html>
 <html>
 <ボディ>
-<h1> こんにちは世界</h1>
+<h1>こんにちは世界</h1>
 <p> 私はGitHub Pages.</p>によって接待される
 </ボディ>
 </html>
